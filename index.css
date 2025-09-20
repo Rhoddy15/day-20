@@ -1,3 +1,77 @@
+
+.main-content {
+	margin-top: 70px;
+	margin-bottom: 70px;
+}
+
+
+.icon-bell svg {
+	vertical-align: middle;
+	width: 26px;
+	height: 26px;
+	stroke: #262626;
+	transition: stroke 0.2s;
+}
+.icon-bell:hover svg {
+	stroke: #0095f6;
+}
+.icon-inbox svg {
+	vertical-align: middle;
+	width: 26px;
+	height: 26px;
+	stroke: #262626;
+	transition: stroke 0.2s;
+}
+.icon-inbox:hover svg {
+	stroke: #0095f6;
+}
+.insta-header-top {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	background: #fff;
+	border-bottom: 1px solid #dbdbdb;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px 30px;
+	z-index: 200;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+.insta-header-top .logo {
+	font-family: 'Grand Hotel', cursive, Arial, sans-serif;
+	font-size: 2rem;
+	color: #262626;
+	letter-spacing: 1px;
+}
+.insta-header-top .search {
+	border: 1px solid #dbdbdb;
+	border-radius: 8px;
+	padding: 6px 12px;
+	background: #fafafa;
+	font-size: 1rem;
+	outline: none;
+	margin: 0 20px;
+}
+.insta-header-top .header-icons-top {
+	display: flex;
+	gap: 18px;
+}
+.insta-header-top .header-icons-top span {
+	font-size: 1.5rem;
+	cursor: pointer;
+	transition: color 0.2s;
+	color: #262626;
+}
+.insta-header-top .header-icons-top span:hover {
+	color: #0095f6;
+}
+
+body {
+	padding-top: 60px;
+	padding-bottom: 60px;
+}
 /* Profile action buttons */
 .profile-actions {
 	display: flex;
@@ -41,6 +115,7 @@ body {
 }
 
 
+
 .insta-header {
 	position: fixed;
 	bottom: 0;
@@ -57,9 +132,9 @@ body {
 }
 .insta-header .header-icons {
 	display: flex;
-	justify-content: center;
-	width: 100%;
-	gap: 30px;
+	justify-content: space-around;
+	flex: 1;
+	gap: 0;
 }
 .insta-header .header-icons span {
 	font-size: 1.7rem;
